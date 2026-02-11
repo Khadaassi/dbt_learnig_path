@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: daily_summary
+    columns:
+      - name: pickup_date
+        tests: [not_null, unique]
+
+  - name: zone_analysis
+    columns:
+      - name: pu_location_id
+        tests: [not_null, unique]
+
+  - name: hourly_patterns
+    columns:
+      - name: hour_of_day
+        tests: [not_null, unique]

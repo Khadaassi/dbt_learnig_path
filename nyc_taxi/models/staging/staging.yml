@@ -1,0 +1,16 @@
+  models:
+    - name: clean_trips
+      description: "Cleaned and enriched trips from RAW.yellow_taxi_trips"
+      columns:
+        - name: pickup_ts
+          tests: [not_null]
+        - name: dropoff_ts
+          tests: [not_null]
+        - name: trip_distance
+          tests: [not_null]
+        - name: pu_location_id
+          tests: [not_null]
+        - name: do_location_id
+          tests: [not_null]
+        - name: trip_duration_min
+          tests: [not_null]
